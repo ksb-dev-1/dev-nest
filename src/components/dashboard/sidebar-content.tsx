@@ -75,9 +75,7 @@ export function SidebarContent() {
   return (
     <>
       <div className="p-4 mb-4">
-        <Link href={ROUTES.DASHBOARD} className="text-lg font-semibold">
-          DevNest
-        </Link>
+        <p className="text-lg font-semibold">DevNest</p>
       </div>
 
       <nav className="flex flex-1 flex-col gap-1 overflow-y-auto px-4 text-sm space-y-2">

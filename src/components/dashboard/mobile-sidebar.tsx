@@ -32,12 +32,11 @@ export function MobileSidebar({ children }: { children: ReactNode }) {
             variant="secondary"
             className="md:hidden"
             aria-label="Open navigation"
-          />
+          >
+            <Menu className="h-5 w-5" />
+          </Button>
         }
-      >
-        <Menu className="h-5 w-5" />
-      </SheetTrigger>
-
+      />
       <SheetContent side="left" className="data-[side=left]:w-64">
         <SheetTitle className="sr-only">Navigation</SheetTitle>
         <SheetDescription className="sr-only">
