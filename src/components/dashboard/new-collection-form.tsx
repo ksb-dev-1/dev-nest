@@ -1,6 +1,6 @@
 "use client";
 
-import type { FormEvent } from "react";
+import type { SubmitEvent } from "react";
 
 import { Button } from "../ui/button";
 import {
@@ -16,7 +16,7 @@ type NewCollectionFormProps = {
 };
 
 export function NewCollectionForm({ onSuccess }: NewCollectionFormProps) {
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     // TODO: save the collection, then close the dialog
     onSuccess();

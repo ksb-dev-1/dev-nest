@@ -1,6 +1,6 @@
 "use client";
 
-import type { FormEvent } from "react";
+import type { SubmitEvent } from "react";
 
 import { Button } from "../ui/button";
 import {
@@ -16,7 +16,7 @@ type NewItemFormProps = {
 };
 
 export function NewItemForm({ onSuccess }: NewItemFormProps) {
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     // TODO: save the item, then close the dialog
     onSuccess();
