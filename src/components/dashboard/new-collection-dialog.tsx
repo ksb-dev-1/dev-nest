@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-import { Plus } from "lucide-react";
+import { FolderPlus } from "lucide-react";
 
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 
@@ -14,8 +14,10 @@ export function NewCollectionDialog() {
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogTrigger render={<Button aria-label="New Collection" />}>
-        <Plus />
+      <DialogTrigger
+        render={<Button variant="secondary" aria-label="New Collection" />}
+      >
+        <FolderPlus />
         <span className="hidden md:inline">New Collection</span>
       </DialogTrigger>
 
